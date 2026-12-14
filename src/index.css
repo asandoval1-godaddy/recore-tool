@@ -1,6 +1,6 @@
 @font-face {
   font-family: 'GD Sherpa';
-  src: url('/fonts/GD_Sherpa_Variable.woff2') format('woff2-variations');
+  src: url('./assets/fonts/GD_Sherpa_Variable.woff2') format('woff2-variations');
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
